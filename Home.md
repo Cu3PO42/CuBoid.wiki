@@ -92,9 +92,9 @@ At this time not all commands are fully implemented.
 
 # Random bits
 
-###$msg
-* **Usage:** $msg <user> <message>
-* **Description:** CDXCIV will deliver the specified message to the specified user the next time it sees that user speaking in a channel.
+###$tell
+* **Usage:** $tell <user> <message>
+* **Description:** CuBoid will deliver the specified message to the specified user the next time it sees that user speaking in a channel.
 * **Note:** In order to use this command, your nick must be registered with NickServ.  To register your nickname with NickServ, type `/msg nickserv register <password> <email>`. When your nick is registered, use `/msg nickserv identify <password>` to authenticate.
 
 **Example:**
