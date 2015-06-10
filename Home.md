@@ -8,118 +8,118 @@ At this time not all commands are fully implemented.
 
 ###$ability
 
-* **Usage:** $ability <ability>
+* **Usage:** $ability \<ability\>
 * **Description:** Displays the description of the given Pokémon ability.
 
 **Example:**
 
 * **Input:** $ability Magician
-* **Output:** <CuBoid> Magician: This Pokemon steals the held item of a target it hits with a move.
+* **Output:** \<CuBoid\> Magician: This Pokemon steals the held item of a target it hits with a move.
 
 ---
 
 ###$eggdata
 
-* **Usage:** !eggdata <pokemon>
+* **Usage:** !eggdata \<pokemon\>
 * **Descriptrion:** Provides the gender ratio, approximate number of steps needed to hatch an egg, the egg groups, and the possible abilities of a given Pokémon.
 
 **Example:**
 
 * **Input:** $eggdata Ekans
-* **Output:** <CuBoid> Ekans: [Gender] 50% M, 50% F | [Hatch Cycles] 5,120 | [Egg Groups] Field / Dragon | [Abilities] Intimidate / Shed Skin DW: Unnerve
+* **Output:** \<CuBoid\> Ekans: [Gender] 50% M, 50% F | [Hatch Cycles] 5,120 | [Egg Groups] Field / Dragon | [Abilities] Intimidate / Shed Skin DW: Unnerve
 
 ---
 
 ###$learn
-* **Usage:** $learn <pokemon> <move>
+* **Usage:** $learn \<pokemon\> \<move\>
 * **Description:** Tells you whether or not the given Pokémon can learn the given move, in addition to giving you the methods by which the Pokémon can learn it if it can.
 
 **Example:**
 
 * **Input:** $learn Ekans Haze
-* **Output:** <CuBoid> Ekans can learn Haze via 6th Gen Level Up at Level 41
+* **Output:** \<CuBoid\> Ekans can learn Haze via 6th Gen Level Up at Level 41
 
 ---
 
 ###$move
-* **Usage:** $move <move>
+* **Usage:** $move \<move\>
 * **Description:** Returns information on the given Pokémon move.
 
 **Example:**
 
 * **Input:** $move nature power
 * **Output:**  
-<CuBoid> [Nature Power] Category: Status | Type: Normal | BP: -- | Acc: -- | PP: 20 (32)  
-<CuBoid> Attack depends on terrain (default Tri Attack).
+\<CuBoid\> [Nature Power] Category: Status | Type: Normal | BP: -- | Acc: -- | PP: 20 (32)  
+\<CuBoid\> Attack depends on terrain (default Tri Attack).
 
 ---
 
 ###$stats
-* **Usage:** $stats <pokemon>[, specific parameters] - If specific parameters aren't given, shows basic info on a Pokemon: its type, base stats, abilities, and base stat total. If specific parameters such as a level, nature, EVs, and so forth are given, it calculates the stats the Pokémon will have.
+* **Usage:** $stats \<pokemon\> [specific parameters] - If specific parameters aren't given, shows basic info on a Pokemon: its type, base stats, abilities, and base stat total. If specific parameters such as a level (in the form 'lvl 100'), nature, EVs (in the form '100 (hp|atk|def|spatk|spdef|spd)'), and so forth are given, it calculates the stats the Pokémon will have.
 
 **Example with no parameters:**
 
 * **Input:** $stats Lugia
-* **Output:** <CuBoid> Lugia: (Psychic/Flying) 106/90/130/90/154/110 [0] Pressure [HA] Multiscale | BST: 680
+* **Output:** \<CuBoid\> Lugia: (Psychic/Flying) 106/90/130/90/154/110 [0] Pressure [HA] Multiscale | BST: 680
 
 **Example with parameters:**
 
-* **Input:** $stats Lugia, lv 70 calm 252 spdef
-* **Output:** <CuBoid> Lugia: (Psychic/Flying) 250/136/208/152/314/180
+* **Input:** $stats Lugia lvl 70 calm 252 spdef
+* **Output:** \<CuBoid\> Lugia: (Psychic/Flying) 250/136/208/152/314/180
 
 ---
 
 ###$type
-* **Usage:** $type <primary[/secondary]>
+* **Usage:** $type \<primary\> [secondary]
 * **Description:** Displays the weaknesses and resistances of a Pokémon with the given typing.
 
 **Example:**
 
-* **Input** $type Bug/Fire
-* **Output** 4x weak to: Rock; 2x weak to: Water, Flying; 4x resistant to: Grass; 2x resistant to:: Ice, Fighting, Bug, Steel, Fairy
+* **Input** $type Bug Fire
+* **Output** 4x weak to: Rock; 2x weak to: Water, Flying; 4x resistant to: Grass; 2x resistant to::Ice, Fighting, Bug, Steel, Fairy
 
 ---
 
 ###$types
-* **Usage:** $types <attacking type> <defending type>
-* **Description:** Tells you whether an <attacking type> attack will deal super effective, neutral, ineffective, or no damage against the defending type specified.
+* **Usage:** $types \<attacking type\> \<defending type\>
+* **Description:** Tells you whether an attacking type attack will deal super effective, neutral, ineffective, or no damage against the defending type specified.
 
 **Example:**
 
 * **Input:** $types Water Rock
-* **Output:** <CDXCIV> Water is super effective against Rock
+* **Output:** \<CuBoid\> Water deals super effective damage against Rock.
 
 
 # Random bits
 
 ###$tell
-* **Usage:** $tell <user> <message>
+* **Usage:** $tell \<user\> \<message\>
 * **Description:** CuBoid will deliver the specified message to the specified user the next time it sees that user speaking in a channel.
 * **Note:** In order to use this command, your nick must be registered with NickServ.  To register your nickname with NickServ, type `/msg nickserv register <password> <email>`. When your nick is registered, use `/msg nickserv identify <password>` to authenticate.
 
 **Example:**
 
 * **Input:** $msg SnowPhoenix <3
-* **Output (sender's end):** <CuBoid> I'll pass that on.
+* **Output (sender's end):** \<CuBoid\> I'll pass that on.
 * **Output (recipient's end, as /query):**  
-<CuBoid>        SparkyPikachu said a few seconds ago to tell you: <3
+\<CuBoid\>        Cu3PO42 said a few seconds ago to tell you: <3
 
 ---
 
 ###$calc
-* **Usage:** $calc <math>
+* **Usage:** $calc \<math\>
 * **Description:** Calculates the value of the given numerical expression, taking the proper order of operations into account. Go [here](http://mathjs.org/docs/expressions/syntax.html) to find out exactly what yo9u can and can't do.
 
 **Example:**
 
 * **Input:** $calc 2 + 2 ^ 2 * 3
-* **Output:** <CuBoid> 14
+* **Output:** \<CuBoid\> 14
 
 ---
 
 ###$ping
 * **Usage:** $ping
-* **Description:** CoBoud will reply with "PONG". You will want to use this to check if the bot is experiencing any problems.
+* **Description:** CoBoid will reply with "PONG". You will want to use this to check if the bot is experiencing any problems.
 
 ---
 
@@ -134,8 +134,8 @@ At this time not all commands are fully implemented.
 <Raia> s('3')/  
 <Lenian> \\('3')z  
 * **Output:**  
-<CuBoid> Raia s('3')/\\('3')z Lenian  
-<CuBoid> ~FABULOUS~
+\<CuBoid\> Raia s('3')/\\('3')z Lenian  
+\<CuBoid\> ~FABULOUS~
 
 # Typegame
 
@@ -143,25 +143,25 @@ This bot also implements Dkbot's typegame. By default it is only active in #Type
 
 ###$typegame
 * **Usage:** $typegame
-* **Description:** This will start a new round of typegame. To guess just type your guess in the channel, or use '$guess <guess>'. If a round is already running, you will be reminded of that.
+* **Description:** This will start a new round of typegame. To guess just type your guess in the channel, or use '$guess \<guess\>'. If a round is already running, you will be reminded of that.
 
 **Example:**
 
 * **Input:** $typegame
-* **Output:** <CuBoid> Name 2 Pokémon with the type Poison/Ground!
+* **Output:** \<CuBoid\> Name 2 Pokémon with the type Poison/Ground!
 
 ---
 
 ###$scramble
 
 * **Usage:** $scramble
-* **Description:** This will start a new round of the scramble game. To guess just type your guess in the channel, or use '$unscramble <guess>'. If a round is already running, you will be reminded of that.
+* **Description:** This will start a new round of the scramble game. To guess just type your guess in the channel, or use '$unscramble \<guess\>'. If a round is already running, you will be reminded of that.
 
 **Example:**
 
 * **Input:** $scramble
-* **Output:** <CuBoid> Unscramble this name: O N G Z N O R B
+* **Output:** \<CuBoid\> Unscramble this name: O N G Z N O R B
 
 ---
 
-Please do note that both can be running at the same time, however guesses that are not prefixed with the appropiate command will be attributed to the most recently invoked one.
+Please do note that both can be running at the same time, however guesses that are not prefixed with the appropriate command will be attributed to the most recently invoked one.
