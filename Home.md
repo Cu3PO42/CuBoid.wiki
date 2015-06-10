@@ -1,8 +1,6 @@
 Welcome to the CuBoid wiki!
 
-CuBoid is an IRC bot designed for Pokémon related channels. At this point it is mostly a replica of the now dead CDXCIV's data functionality. Documentation for these commands derived from the original documentation, kindly provided by [SnowPhoenix](https://github.com/SnowPhoenix).
-
-At this time not all commands are fully implemented.
+CuBoid is an IRC bot designed for Pokémon related channels. At this point it is mostly a replica of the now dead CDXCIV's data functionality. Documentation for these commands derived from the original documentation, kindly provided by and used with permission from [SnowPhoenix](https://github.com/SnowPhoenix).
 
 # Data Queries
 
