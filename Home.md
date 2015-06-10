@@ -36,7 +36,7 @@ At this time not all commands are fully implemented.
 
 **Example:**
 
-* **Input:** $learn Ekans, Haze
+* **Input:** $learn Ekans Haze
 * **Output:** <CuBoid> Ekans can learn Haze via 6th Gen Level Up at Level 41
 
 ---
