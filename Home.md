@@ -30,7 +30,7 @@ CuBoid is an IRC bot designed for Pokémon related channels. At this point it is
 
 ###$learn
 * **Usage:** $learn \<pokemon\> \<move\>
-* **Description:** Tells you whether or not the given Pokémon can learn the given move, in addition to giving you the methods by which the Pokémon can learn it if it can. At this point the underlying database does unfortunately not contain info about event only moves and those new to ORAS.
+* **Description:** Tells you whether or not the given Pokémon can learn the given move, in addition to giving you the methods by which the Pokémon can learn it if it can. At this point the underlying database does unfortunately not contain info about event only moves, those from XD and those new to ORAS. False negatives are possible.
 
 **Example:**
 
@@ -117,7 +117,13 @@ CuBoid is an IRC bot designed for Pokémon related channels. At this point it is
 
 ###$ping
 * **Usage:** $ping
-* **Description:** CoBoid will reply with "PONG". You will want to use this to check if the bot is experiencing any problems.
+* **Description:** CuBoid will reply with "PONG". You will want to use this to check if the bot is experiencing any problems.
+
+---
+
+###$docs
+* **Usage:** $docs
+* **Description:** Link to this page.
 
 ---
 
