@@ -18,7 +18,7 @@ CuBoid is an IRC bot designed for Pokémon related channels. At this point it is
 
 ###$eggdata
 
-* **Usage:** !eggdata \<pokemon\>
+* **Usage:** $eggdata \<pokemon\>
 * **Descriptrion:** Provides the gender ratio, approximate number of steps needed to hatch an egg, the egg groups, and the possible abilities of a given Pokémon.
 
 **Example:**
