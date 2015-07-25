@@ -97,7 +97,7 @@ CuBoid is an IRC bot designed for Pokémon related channels. At this point it is
 
 **Example:**
 
-* **Input:** $msg SnowPhoenix <3
+* **Input:** $tell SnowPhoenix <3
 * **Output (sender's end):** \<CuBoid\> I'll pass that on.
 * **Output (recipient's end, as /query):**  
 \<CuBoid\>        Cu3PO42 said a few seconds ago to tell you: <3
